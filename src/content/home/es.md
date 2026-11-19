@@ -2,7 +2,7 @@
 locale: es
 title: Cristhian Melo
 intro: |-
-  Soy **ingeniero de software en Colombia**. Me gusta construir cosas y entender cómo funcionan por dentro. He trabajado en aplicaciones web, de escritorio y móviles. Me importa la arquitectura de software y que el código sea fácil de mantener.
+  Soy **ingeniero de software nacido en Colombia**. Me gusta construir cosas y entender cómo funcionan por dentro. He trabajado en aplicaciones web, de escritorio y móviles. Me importa la arquitectura de software y que el código sea fácil de mantener.
 
   Llevo más de una década usando Linux. Dos ideas de ese mundo se me han quedado: mantener las cosas simples y hacer que cada parte cumpla bien su función.
 
